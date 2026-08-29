@@ -23,8 +23,8 @@ Backend de gestión de proyectos y tareas construido en **.NET 10** siguiendo **
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/ElGatoProyectos/gestion-tareas-con-notificacion.net.git
-cd gestion-tareas-con-notificacion.net/project
+git clone https://github.com/AMGerald/task_management.git
+cd task_management
 ```
 
 ### 2. Levantar la base de datos (PostgreSQL)
